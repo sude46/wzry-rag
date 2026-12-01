@@ -1,0 +1,80 @@
+{"id": "mech_000", "question": "橘右京的被动是什么", "type": "机制", "relevant_doc_ids": ["hero_163_basic", "hero_163_skill_0", "hero_163_skill_1", "hero_163_skill_2", "hero_163_skill_3", "hero_163_equip_0", "hero_163_equip_1", "hero_163_mingwen"], "version": "S35", "subject": "橘右京"}
+{"id": "mech_001", "question": "韩信的大招效果是什么", "type": "机制", "relevant_doc_ids": ["hero_150_basic", "hero_150_skill_0", "hero_150_skill_1", "hero_150_skill_2", "hero_150_skill_3", "hero_150_equip_0", "hero_150_equip_1", "hero_150_mingwen"], "version": "S35", "subject": "韩信"}
+{"id": "mech_002", "question": "高渐离的一技能有什么用", "type": "机制", "relevant_doc_ids": ["hero_115_basic", "hero_115_skill_0", "hero_115_skill_1", "hero_115_skill_2", "hero_115_skill_3", "hero_115_equip_0", "hero_115_equip_1", "hero_115_mingwen"], "version": "S35", "subject": "高渐离"}
+{"id": "mech_003", "question": "钟无艳的二技能有什么用", "type": "机制", "relevant_doc_ids": ["hero_117_basic", "hero_117_skill_0", "hero_117_skill_1", "hero_117_skill_2", "hero_117_skill_3", "hero_117_equip_0", "hero_117_equip_1", "hero_117_mingwen"], "version": "S35", "subject": "钟无艳"}
+{"id": "mech_004", "question": "梦奇的二技能是什么", "type": "机制", "relevant_doc_ids": ["hero_198_basic", "hero_198_skill_0", "hero_198_skill_1", "hero_198_skill_2", "hero_198_skill_3", "hero_198_equip_0", "hero_198_equip_1", "hero_198_mingwen"], "version": "S35", "subject": "梦奇"}
+{"id": "mech_005", "question": "狂铁的大招效果是什么", "type": "机制", "relevant_doc_ids": ["hero_503_basic", "hero_503_skill_0", "hero_503_skill_1", "hero_503_skill_2", "hero_503_skill_3", "hero_503_equip_0", "hero_503_equip_1", "hero_503_mingwen"], "version": "S35", "subject": "狂铁"}
+{"id": "mech_006", "question": "艾琳的二技能冷却多久", "type": "机制", "relevant_doc_ids": ["hero_155_basic", "hero_155_skill_0", "hero_155_skill_1", "hero_155_skill_2", "hero_155_skill_3", "hero_155_equip_0", "hero_155_equip_1", "hero_155_mingwen"], "version": "S35", "subject": "艾琳"}
+{"id": "mech_007", "question": "典韦的二技能有什么用", "type": "机制", "relevant_doc_ids": ["hero_129_basic", "hero_129_skill_0", "hero_129_skill_1", "hero_129_skill_2", "hero_129_skill_3", "hero_129_equip_0", "hero_129_equip_1", "hero_129_mingwen"], "version": "S35", "subject": "典韦"}
+{"id": "mech_008", "question": "孙膑的一技能冷却多久", "type": "机制", "relevant_doc_ids": ["hero_118_basic", "hero_118_skill_0", "hero_118_skill_1", "hero_118_skill_2", "hero_118_skill_3", "hero_118_equip_0", "hero_118_equip_1", "hero_118_mingwen"], "version": "S35", "subject": "孙膑"}
+{"id": "mech_009", "question": "杨玉环的大招效果是什么", "type": "机制", "relevant_doc_ids": ["hero_176_basic", "hero_176_skill_0", "hero_176_skill_1", "hero_176_skill_2", "hero_176_skill_3", "hero_176_equip_0", "hero_176_equip_1", "hero_176_mingwen"], "version": "S35", "subject": "杨玉环"}
+{"id": "mech_010", "question": "曹操的大招效果是什么", "type": "机制", "relevant_doc_ids": ["hero_128_basic", "hero_128_skill_0", "hero_128_skill_1", "hero_128_skill_2", "hero_128_skill_3", "hero_128_equip_0", "hero_128_equip_1", "hero_128_mingwen"], "version": "S35", "subject": "曹操"}
+{"id": "mech_011", "question": "周瑜的二技能是什么", "type": "机制", "relevant_doc_ids": ["hero_124_basic", "hero_124_skill_0", "hero_124_skill_1", "hero_124_skill_2", "hero_124_skill_3", "hero_124_equip_0", "hero_124_equip_1", "hero_124_mingwen"], "version": "S35", "subject": "周瑜"}
+{"id": "mech_012", "question": "上官婉儿的被动有什么用", "type": "机制", "relevant_doc_ids": ["hero_513_basic", "hero_513_skill_0", "hero_513_skill_1", "hero_513_skill_2", "hero_513_skill_3", "hero_513_equip_0", "hero_513_equip_1", "hero_513_mingwen"], "version": "S35", "subject": "上官婉儿"}
+{"id": "mech_013", "question": "露娜的二技能是什么", "type": "机制", "relevant_doc_ids": ["hero_146_basic", "hero_146_skill_0", "hero_146_skill_1", "hero_146_skill_2", "hero_146_skill_3", "hero_146_equip_0", "hero_146_equip_1", "hero_146_mingwen"], "version": "S35", "subject": "露娜"}
+{"id": "mech_014", "question": "嬴政的一技能冷却多久", "type": "机制", "relevant_doc_ids": ["hero_110_basic", "hero_110_skill_0", "hero_110_skill_1", "hero_110_skill_2", "hero_110_skill_3", "hero_110_equip_0", "hero_110_equip_1", "hero_110_mingwen"], "version": "S35", "subject": "嬴政"}
+{"id": "mech_015", "question": "典韦的被动有什么用", "type": "机制", "relevant_doc_ids": ["hero_129_basic", "hero_129_skill_0", "hero_129_skill_1", "hero_129_skill_2", "hero_129_skill_3", "hero_129_equip_0", "hero_129_equip_1", "hero_129_mingwen"], "version": "S35", "subject": "典韦"}
+{"id": "mech_016", "question": "朵莉亚的被动是什么", "type": "机制", "relevant_doc_ids": ["hero_159_basic", "hero_159_skill_0", "hero_159_skill_1", "hero_159_skill_2", "hero_159_skill_3", "hero_159_equip_0", "hero_159_equip_1", "hero_159_mingwen"], "version": "S35", "subject": "朵莉亚"}
+{"id": "mech_017", "question": "张良的二技能是什么", "type": "机制", "relevant_doc_ids": ["hero_156_basic", "hero_156_skill_0", "hero_156_skill_1", "hero_156_skill_2", "hero_156_skill_3", "hero_156_equip_0", "hero_156_equip_1", "hero_156_mingwen"], "version": "S35", "subject": "张良"}
+{"id": "mech_018", "question": "铠的被动有什么用", "type": "机制", "relevant_doc_ids": ["hero_193_basic", "hero_193_skill_0", "hero_193_skill_1", "hero_193_skill_2", "hero_193_skill_3", "hero_193_equip_0", "hero_193_equip_1", "hero_193_mingwen"], "version": "S35", "subject": "铠"}
+{"id": "mech_019", "question": "黄忠的大招效果是什么", "type": "机制", "relevant_doc_ids": ["hero_192_basic", "hero_192_skill_0", "hero_192_skill_1", "hero_192_skill_2", "hero_192_skill_3", "hero_192_equip_0", "hero_192_equip_1", "hero_192_mingwen"], "version": "S35", "subject": "黄忠"}
+{"id": "mech_020", "question": "钟馗的大招是什么", "type": "机制", "relevant_doc_ids": ["hero_175_basic", "hero_175_skill_0", "hero_175_skill_1", "hero_175_skill_2", "hero_175_skill_3", "hero_175_equip_0", "hero_175_equip_1", "hero_175_mingwen"], "version": "S35", "subject": "钟馗"}
+{"id": "mech_021", "question": "嫦娥的大招效果是什么", "type": "机制", "relevant_doc_ids": ["hero_515_basic", "hero_515_skill_0", "hero_515_skill_1", "hero_515_skill_2", "hero_515_skill_3", "hero_515_equip_0", "hero_515_equip_1", "hero_515_mingwen"], "version": "S35", "subject": "嫦娥"}
+{"id": "mech_022", "question": "狂铁的被动有什么用", "type": "机制", "relevant_doc_ids": ["hero_503_basic", "hero_503_skill_0", "hero_503_skill_1", "hero_503_skill_2", "hero_503_skill_3", "hero_503_equip_0", "hero_503_equip_1", "hero_503_mingwen"], "version": "S35", "subject": "狂铁"}
+{"id": "mech_023", "question": "貂蝉的二技能有什么用", "type": "机制", "relevant_doc_ids": ["hero_141_basic", "hero_141_skill_0", "hero_141_skill_1", "hero_141_skill_2", "hero_141_skill_3", "hero_141_equip_0", "hero_141_equip_1", "hero_141_mingwen"], "version": "S35", "subject": "貂蝉"}
+{"id": "mech_024", "question": "杨戬的大招效果是什么", "type": "机制", "relevant_doc_ids": ["hero_178_basic", "hero_178_skill_0", "hero_178_skill_1", "hero_178_skill_2", "hero_178_skill_3", "hero_178_equip_0", "hero_178_equip_1", "hero_178_mingwen"], "version": "S35", "subject": "杨戬"}
+{"id": "refuse_000", "question": "元流之子(刺客)的大招是什么", "type": "拒答", "relevant_doc_ids": ["hero_583_basic"], "version": "S35", "subject": "元流之子(刺客)"}
+{"id": "refuse_001", "question": "卢雅那的大招是什么", "type": "拒答", "relevant_doc_ids": ["hero_547_basic"], "version": "S35", "subject": "卢雅那"}
+{"id": "refuse_002", "question": "大司命的大招是什么", "type": "拒答", "relevant_doc_ids": ["hero_517_basic"], "version": "S35", "subject": "大司命"}
+{"id": "refuse_003", "question": "大禹的大招是什么", "type": "拒答", "relevant_doc_ids": ["hero_188_basic"], "version": "S35", "subject": "大禹"}
+{"id": "refuse_004", "question": "孙权的大招是什么", "type": "拒答", "relevant_doc_ids": ["hero_151_basic"], "version": "S35", "subject": "孙权"}
+{"id": "item_000", "question": "咒术典籍的属性是什么", "type": "装备", "relevant_doc_ids": ["equip_1211"], "version": "S35", "subject": "咒术典籍"}
+{"id": "item_001", "question": "末世适合什么英雄出", "type": "装备", "relevant_doc_ids": ["equip_1126"], "version": "S35", "subject": "末世"}
+{"id": "item_002", "question": "极影·救赎的被动是什么", "type": "装备", "relevant_doc_ids": ["equip_1721"], "version": "S35", "subject": "极影·救赎"}
+{"id": "item_003", "question": "匕首的属性是什么", "type": "装备", "relevant_doc_ids": ["equip_1112"], "version": "S35", "subject": "匕首"}
+{"id": "item_004", "question": "玛瑙护心镜多少钱", "type": "装备", "relevant_doc_ids": ["equip_13211"], "version": "S35", "subject": "玛瑙护心镜"}
+{"id": "item_005", "question": "名刀·司命的属性是什么", "type": "装备", "relevant_doc_ids": ["equip_1127"], "version": "S35", "subject": "名刀·司命"}
+{"id": "item_006", "question": "近卫的被动是什么", "type": "装备", "relevant_doc_ids": ["equip_1714"], "version": "S35", "subject": "近卫"}
+{"id": "item_007", "question": "逐风的被动是什么", "type": "装备", "relevant_doc_ids": ["equip_1159"], "version": "S35", "subject": "逐风"}
+{"id": "item_008", "question": "虚无法杖多少钱", "type": "装备", "relevant_doc_ids": ["equip_1231"], "version": "S35", "subject": "虚无法杖"}
+{"id": "item_009", "question": "不死鸟之眼的被动是什么", "type": "装备", "relevant_doc_ids": ["equip_1334"], "version": "S35", "subject": "不死鸟之眼"}
+{"id": "item_010", "question": "神隐斗篷的被动是什么", "type": "装备", "relevant_doc_ids": ["equip_1323"], "version": "S35", "subject": "神隐斗篷"}
+{"id": "item_011", "question": "力量腰带多少钱", "type": "装备", "relevant_doc_ids": ["equip_1321"], "version": "S35", "subject": "力量腰带"}
+{"id": "item_012", "question": "碎星锤适合什么英雄出", "type": "装备", "relevant_doc_ids": ["equip_1131"], "version": "S35", "subject": "碎星锤"}
+{"id": "item_013", "question": "仁者破晓适合什么英雄出", "type": "装备", "relevant_doc_ids": ["equip_1155"], "version": "S35", "subject": "仁者破晓"}
+{"id": "item_014", "question": "无尽战刃的被动是什么", "type": "装备", "relevant_doc_ids": ["equip_1133"], "version": "S35", "subject": "无尽战刃"}
+{"id": "item_015", "question": "破茧之衣的被动是什么", "type": "装备", "relevant_doc_ids": ["equip_1244"], "version": "S35", "subject": "破茧之衣"}
+{"id": "item_016", "question": "不祥征兆的属性是什么", "type": "装备", "relevant_doc_ids": ["equip_1333"], "version": "S35", "subject": "不祥征兆"}
+{"id": "item_017", "question": "穿云弓的属性是什么", "type": "装备", "relevant_doc_ids": ["equip_1154"], "version": "S35", "subject": "穿云弓"}
+{"id": "item_018", "question": "附魔之羽的属性是什么", "type": "装备", "relevant_doc_ids": ["equip_11110"], "version": "S35", "subject": "附魔之羽"}
+{"id": "item_019", "question": "游击弯刀适合什么英雄出", "type": "装备", "relevant_doc_ids": ["equip_1521"], "version": "S35", "subject": "游击弯刀"}
+{"id": "lore_000", "question": "孙膑是什么定位的英雄", "type": "背景", "relevant_doc_ids": ["hero_118_basic", "hero_118_skill_0", "hero_118_skill_1", "hero_118_skill_2", "hero_118_skill_3", "hero_118_equip_0", "hero_118_equip_1", "hero_118_mingwen"], "version": "S35", "subject": "孙膑"}
+{"id": "lore_001", "question": "马可波罗是什么定位的英雄", "type": "背景", "relevant_doc_ids": ["hero_132_basic", "hero_132_skill_0", "hero_132_skill_1", "hero_132_skill_2", "hero_132_skill_3", "hero_132_equip_0", "hero_132_equip_1", "hero_132_mingwen"], "version": "S35", "subject": "马可波罗"}
+{"id": "lore_002", "question": "西施是什么定位的英雄", "type": "背景", "relevant_doc_ids": ["hero_523_basic", "hero_523_skill_0", "hero_523_skill_1", "hero_523_skill_2", "hero_523_skill_3", "hero_523_equip_0", "hero_523_equip_1", "hero_523_mingwen"], "version": "S35", "subject": "西施"}
+{"id": "lore_003", "question": "空空儿是什么定位的英雄", "type": "拒答", "relevant_doc_ids": ["hero_550_basic"], "version": "S35", "subject": "空空儿"}
+{"id": "lore_004", "question": "孙尚香是什么定位的英雄", "type": "背景", "relevant_doc_ids": ["hero_111_basic", "hero_111_skill_0", "hero_111_skill_1", "hero_111_skill_2", "hero_111_skill_3", "hero_111_equip_0", "hero_111_equip_1", "hero_111_mingwen"], "version": "S35", "subject": "孙尚香"}
+{"id": "lore_005", "question": "刘备是什么定位的英雄", "type": "背景", "relevant_doc_ids": ["hero_170_basic", "hero_170_skill_0", "hero_170_skill_1", "hero_170_skill_2", "hero_170_skill_3", "hero_170_equip_0", "hero_170_equip_1", "hero_170_mingwen"], "version": "S35", "subject": "刘备"}
+{"id": "lore_006", "question": "小乔是什么定位的英雄", "type": "背景", "relevant_doc_ids": ["hero_106_basic", "hero_106_skill_0", "hero_106_skill_1", "hero_106_skill_2", "hero_106_skill_3", "hero_106_equip_0", "hero_106_equip_1", "hero_106_mingwen"], "version": "S35", "subject": "小乔"}
+{"id": "lore_007", "question": "敖隐是什么定位的英雄", "type": "拒答", "relevant_doc_ids": ["hero_519_basic"], "version": "S35", "subject": "敖隐"}
+{"id": "lore_008", "question": "高渐离是什么定位的英雄", "type": "背景", "relevant_doc_ids": ["hero_115_basic", "hero_115_skill_0", "hero_115_skill_1", "hero_115_skill_2", "hero_115_skill_3", "hero_115_equip_0", "hero_115_equip_1", "hero_115_mingwen"], "version": "S35", "subject": "高渐离"}
+{"id": "lore_009", "question": "张良是什么定位的英雄", "type": "背景", "relevant_doc_ids": ["hero_156_basic", "hero_156_skill_0", "hero_156_skill_1", "hero_156_skill_2", "hero_156_skill_3", "hero_156_equip_0", "hero_156_equip_1", "hero_156_mingwen"], "version": "S35", "subject": "张良"}
+{"id": "lore_010", "question": "鬼谷子是什么定位的英雄", "type": "背景", "relevant_doc_ids": ["hero_189_basic", "hero_189_skill_0", "hero_189_skill_1", "hero_189_skill_2", "hero_189_skill_3", "hero_189_equip_0", "hero_189_equip_1", "hero_189_mingwen"], "version": "S35", "subject": "鬼谷子"}
+{"id": "lore_011", "question": "讲讲元流之子(刺客)这个角色", "type": "拒答", "relevant_doc_ids": ["hero_583_basic"], "version": "S35", "subject": "元流之子(刺客)"}
+{"id": "lore_012", "question": "讲讲沈梦溪这个角色", "type": "背景", "relevant_doc_ids": ["hero_312_basic", "hero_312_skill_0", "hero_312_skill_1", "hero_312_skill_2", "hero_312_skill_3", "hero_312_equip_0", "hero_312_equip_1", "hero_312_mingwen"], "version": "S35", "subject": "沈梦溪"}
+{"id": "lore_013", "question": "蒙犽是什么定位的英雄", "type": "背景", "relevant_doc_ids": ["hero_524_basic", "hero_524_skill_0", "hero_524_skill_1", "hero_524_skill_2", "hero_524_skill_3", "hero_524_equip_0", "hero_524_equip_1", "hero_524_mingwen"], "version": "S35", "subject": "蒙犽"}
+{"id": "lore_014", "question": "讲讲镜这个角色", "type": "背景", "relevant_doc_ids": ["hero_531_basic", "hero_531_skill_0", "hero_531_skill_1", "hero_531_skill_2", "hero_531_skill_3", "hero_531_equip_0", "hero_531_equip_1", "hero_531_mingwen"], "version": "S35", "subject": "镜"}
+{"id": "slang_000", "question": "名刀是什么", "type": "黑话", "relevant_doc_ids": ["equip_1127"], "version": "S35", "subject": "名刀·司命"}
+{"id": "slang_001", "question": "帽子有什么用", "type": "黑话", "relevant_doc_ids": ["equip_1232"], "version": "S35", "subject": "博学者之怒"}
+{"id": "slang_002", "question": "法穿鞋是什么", "type": "黑话", "relevant_doc_ids": ["equip_1424"], "version": "S35", "subject": "秘法之靴"}
+{"id": "slang_003", "question": "攻速鞋是什么", "type": "黑话", "relevant_doc_ids": ["equip_1425"], "version": "S35", "subject": "急速战靴"}
+{"id": "slang_004", "question": "抵抗鞋是什么", "type": "黑话", "relevant_doc_ids": ["equip_1422"], "version": "S35", "subject": "抵抗之靴"}
+{"id": "slang_005", "question": "黑切有什么用", "type": "黑话", "relevant_doc_ids": ["equip_1137"], "version": "S35", "subject": "暗影战斧"}
+{"id": "slang_006", "question": "红叉多少钱", "type": "黑话", "relevant_doc_ids": ["equip_1136"], "version": "S35", "subject": "影刃"}
+{"id": "slang_007", "question": "冰痕多少钱", "type": "黑话", "relevant_doc_ids": ["equip_13310"], "version": "S35", "subject": "冰痕之握"}
+{"id": "slang_008", "question": "魔女有什么用", "type": "黑话", "relevant_doc_ids": ["equip_1335"], "version": "S35", "subject": "魔女斗篷"}
+{"id": "slang_009", "question": "不详是什么", "type": "黑话", "relevant_doc_ids": ["equip_1333"], "version": "S35", "subject": "不祥征兆"}
+{"id": "slang_010", "question": "反甲有什么用", "type": "黑话", "relevant_doc_ids": ["equip_1327"], "version": "S35", "subject": "反伤刺甲"}
+{"id": "slang_011", "question": "复活甲多少钱", "type": "黑话", "relevant_doc_ids": ["equip_1337"], "version": "S35", "subject": "贤者的庇护"}
+{"id": "slang_012", "question": "金身有什么用", "type": "黑话", "relevant_doc_ids": ["equip_1239"], "version": "S35", "subject": "辉月"}
+{"id": "slang_013", "question": "CD鞋有什么用", "type": "黑话", "relevant_doc_ids": ["equip_1423"], "version": "S35", "subject": "冷静之靴"}
+{"id": "slang_014", "question": "冰心多少钱", "type": "黑话", "relevant_doc_ids": ["equip_1336"], "version": "S35", "subject": "极寒风暴"}

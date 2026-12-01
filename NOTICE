@@ -1,0 +1,17 @@
+wzry-rag
+Copyright (c) 2026 wzry-rag contributors
+
+The source code and evaluation methodology in this repository are licensed
+under the MIT License. See LICENSE.
+
+This repository does NOT include the Honor of Kings corpus. Game text, hero
+descriptions, skill descriptions, item descriptions and lore are the property
+of Tencent and are not redistributed here or covered by the MIT License.
+`data/processed/`, `data/chunks/*.jsonl`, crawl output under `data/raw/`, and
+per-question evaluation outputs are gitignored and remain local.
+
+Any data you add locally to run the pipeline is your responsibility; make sure
+you have the right to use it.
+
+"Honor of Kings" and "王者荣耀" are trademarks of Tencent. This project is not
+affiliated with or endorsed by Tencent.

@@ -1,0 +1,15 @@
+.git
+.venv
+local-reports
+reports
+chroma_db
+data/raw
+data/processed
+data/chunks/*.jsonl
+scripts/data/raw
+eval/results
+eval/gold.local.jsonl
+.env
+__pycache__
+.pytest_cache
+.ruff_cache

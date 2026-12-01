@@ -1,0 +1,3 @@
+{"doc_id": "hero_900_basic", "subject": "云舟", "type": "英雄", "text": "云舟(示例英雄),定位:法师", "source_url": "https://example.com/hero/900", "version": "synthetic"}
+{"doc_id": "hero_900_skill_0", "subject": "云舟", "type": "技能", "text": "云舟的被动「示例被动」，冷却值：0，消耗：0。这是一条用于演示分块与引用格式的合成技能描述。", "source_url": "https://example.com/hero/900", "version": "synthetic"}
+{"doc_id": "item_9001", "subject": "星辉之刃", "type": "装备", "text": "星辉之刃，价格：2100。这是一条合成的装备说明，仅用于演示数据格式。", "source_url": "https://example.com/item/9001", "version": "synthetic"}

@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+
+# Local-only analysis, reports and interview notes
+local-reports/
+analysis.md
+reports/
+eval/results_*.jsonl
+eval/*results*.jsonl
+eval/results/
+eval/dataset_80.skeleton.jsonl
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+
+# Third-party corpus: not redistributed (see NOTICE)
+data/processed/*.jsonl
+data/chunks/*.jsonl
+scripts/data/raw/
+eval/gold.local.jsonl
+
+# Generated / large artifacts
+chroma_db/
+data/raw/
+data/chunks.ingest/
+*.log
+.DS_Store
